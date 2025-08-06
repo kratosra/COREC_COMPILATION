@@ -211,3 +211,5 @@ Ce projet est réalisé par :
 ## Auteurs
 
 - **Jadi Ahmed Amine** 
+## License
+[![MIT License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
