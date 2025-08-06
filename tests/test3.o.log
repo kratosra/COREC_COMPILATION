@@ -1,0 +1,233 @@
+[Nouvelle ligne] Ligne 2
+[Mot-clé] PROG
+[Identifiant] Calculatrice
+[Symbole] ACCO
+[DEBUG] Fin de la liste de fonctions.
+[Nouvelle ligne] Ligne 3
+[Nouvelle ligne] Ligne 4
+[Mot-clé] DEF
+[Mot-clé] MAIN
+[Symbole] ACCO
+[Nouvelle ligne] Ligne 5
+[Mot-clé] LOC_TOK
+[Identifiant] NR
+[Symbole] VIRG
+[DEBUG] Déclaration de l'identifiant 'NR'.
+[DEBUG] Déclaration reconnue.
+[Identifiant] NQ
+[Symbole] VIRG
+[DEBUG] Déclaration de l'identifiant 'NQ'.
+[DEBUG] Nouvelle déclaration ajoutée.
+[Identifiant] NP
+[Nouvelle ligne] Ligne 6
+[Mot-clé] DOM_TOK
+[DEBUG] Déclaration de l'identifiant 'NP'.
+[DEBUG] Nouvelle déclaration ajoutée.
+[DEBUG] Déclarations locales reconnues.
+[Identifiant] k
+[Mot-clé] IN
+[Symbole] CROO
+[Nombre entier] 1
+[DEBUG] Constante entière : 1 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] DOTDOT
+[DEBUG] Terme reconnu.
+[Identifiant] NP
+[Opérateur] MOINS
+[DEBUG] Identifiant reconnu : 'NP'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[Nombre entier] 1
+[DEBUG] Constante entière : 1 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] CROF
+[DEBUG] Expression arithmétique : soustraction reconnue.
+[DEBUG] Domaine : k in [..] reconnu.
+[DEBUG] Domaine reconnu.
+[Nouvelle ligne] Ligne 7
+[Mot-clé] REC_TOK
+[DEBUG] Section 'Dom:' reconnue.
+[Symbole] ACCO
+[Nouvelle ligne] Ligne 8
+[Identifiant] NP
+[Opérateur] PLUSEQ
+[DEBUG] Opérateur d'affectation : '+='.
+[Nombre entier] 7
+[DEBUG] Constante entière : 7 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] PV
+[DEBUG] Terme reconnu.
+[DEBUG] Affectation reconnue : NP (opération).
+[DEBUG] Instruction reconnue.
+[Nouvelle ligne] Ligne 9
+[Identifiant] NR
+[Opérateur] MINUSEQ
+[DEBUG] Opérateur d'affectation : '-='.
+[Nombre entier] 8
+[DEBUG] Constante entière : 8 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] PV
+[DEBUG] Terme reconnu.
+[DEBUG] Affectation reconnue : NR (opération).
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[Nouvelle ligne] Ligne 10
+[Identifiant] NQ
+[Opérateur] MULEQ
+[DEBUG] Opérateur d'affectation : '*='.
+[Nombre entier] 9
+[DEBUG] Constante entière : 9 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] PV
+[DEBUG] Terme reconnu.
+[DEBUG] Affectation reconnue : NQ (opération).
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[Nouvelle ligne] Ligne 11
+[Identifiant] NP
+[Opérateur] DIVEQ
+[DEBUG] Opérateur d'affectation : '/='.
+[Nombre entier] 2
+[DEBUG] Constante entière : 2 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] PV
+[DEBUG] Terme reconnu.
+[DEBUG] Affectation reconnue : NP (opération).
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[Nouvelle ligne] Ligne 12
+[Identifiant] NP
+[Opérateur] EQ
+[DEBUG] Opérateur d'affectation : '='.
+[Nombre entier] 3
+[DEBUG] Constante entière : 3 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] PV
+[DEBUG] Terme reconnu.
+[DEBUG] Affectation reconnue : NP (opération).
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[Nouvelle ligne] Ligne 13
+[Identifiant] NP
+[Opérateur] PLUSEQ
+[DEBUG] Opérateur d'affectation : '+='.
+[Identifiant] NP
+[Opérateur] PLUS
+[DEBUG] Identifiant reconnu : 'NP'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[Nombre entier] 4
+[DEBUG] Constante entière : 4 reconnue.
+[DEBUG] Facteur reconnu.
+[Opérateur] MUL
+[Symbole] PARO
+[Nombre entier] 4
+[DEBUG] Constante entière : 4 reconnue.
+[DEBUG] Facteur reconnu.
+[Opérateur] MOINS
+[DEBUG] Terme reconnu.
+[Identifiant] NQ
+[Symbole] PARF
+[DEBUG] Identifiant reconnu : 'NQ'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Expression arithmétique : soustraction reconnue.
+[DEBUG] Expression entre parenthèses reconnue.
+[DEBUG] Multiplication reconnue.
+[Symbole] PV
+[DEBUG] Expression arithmétique : addition reconnue.
+[DEBUG] Affectation reconnue : NP (opération).
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[Nouvelle ligne] Ligne 14
+[Mot-clé] PRINT
+[Symbole] PARO
+[Identifiant] NP
+[Symbole] PARF
+[DEBUG] Impression de la variable 'NP'.
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[Symbole] PV
+[Nouvelle ligne] Ligne 15
+[Mot-clé] PRINT
+[Symbole] PARO
+[Identifiant] NQ
+[SymboErreur : Nœud ASSIGN avec nombre incorrect de enfants.
+Erreur : Nœud ASSIGN avec nombre incorrect de enfants.
+Erreur : Nœud ASSIGN avec nombre incorrect de enfants.
+Erreur : Nœud ASSIGN avec nombre incorrect de enfants.
+Erreur : Nœud ASSIGN avec nombre incorrect de enfants.
+Erreur : Nœud ASSIGN avec nombre incorrect de enfants.
+le] PARF
+[DEBUG] Impression de la variable 'NQ'.
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[Symbole] PV
+[Nouvelle ligne] Ligne 16
+[Mot-clé] PRINT
+[Symbole] PARO
+[Identifiant] NR
+[Symbole] PARF
+[DEBUG] Impression de la variable 'NR'.
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[Nouvelle ligne] Ligne 17
+[Nouvelle ligne] Ligne 18
+[Nouvelle ligne] Ligne 19
+[Symbole] ACCF
+[DEBUG] Bloc d'instructions reconnu.
+[DEBUG] Section 'Rec:' reconnue.
+[Nouvelle ligne] Ligne 20
+[Symbole] ACCF
+[Nouvelle ligne] Ligne 21
+[Symbole] ACCF
+Programme 'Calculatrice' reconnu.
+[Nouvelle ligne] Ligne 22
+[Nouvelle ligne] Ligne 23
+[Nouvelle ligne] Ligne 24
+[Nouvelle ligne] Ligne 25
+
+=== Vérification des dépendances fonctionnelles ===
+Graphe des dépendances :
+
+=== Vérification des références aux indices de tableaux ===
+
+=== Vérification d'accessibilité des variables dans les sections 'Rec:' ===
+
+=== Arbre Syntaxique Abstrait ===
+ PROGRAM, Val: Calculatrice
+   FUNCTIONS
+   MAIN, Val: Main
+     LOC
+       DECL_LIST
+         VAR_DECL, Val: NR
+         VAR_DECL, Val: NQ
+         VAR_DECL, Val: NP
+     DOM
+       DOMLIST
+         DOMAIN, Val: k
+           CONST, Val: 1
+           SUB
+             VAR, Val: NP
+             CONST, Val: 1
+     REC
+       BLOCKINST
+         LISTEI
+           ASSIGN, Val: NP
+             OP_PLUSEQ, Val: +=
+               CONST, Val: 7
+           ASSIGN, Val: NR
+             OP_MINUSEQ, Val: -=
+               CONST, Val: 8
+           ASSIGN, Val: NQ
+             OP_MULEQ, Val: *=
+               CONST, Val: 9
+           ASSIGN, Val: NP
+             OP_DIVEQ, Val: /=
+               CONST, Val: 2
+           ASSIGN, Val: NP
+             OP_EQ, Val: =
+               CONST, Val: 3
+           ASSIGN, Val: NP
+             OP_PLUSEQ, Val: +=
+               ADD
+                 VAR, Val: NP
+                 MUL
+                   CONST, Val: 4
+                   SUB
+                     CONST, Val: 4
+                     VAR, Val: NQ
+           PRINT, Val: NP
+           PRINT, Val: NQ
+           PRINT, Val: NR

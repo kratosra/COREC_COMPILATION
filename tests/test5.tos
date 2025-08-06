@@ -1,0 +1,1233 @@
+[Mot-clé] PROG
+[Identifiant] doitgen
+[Symbole] ACCO
+[DEBUG] Fin de la liste de fonctions.
+[Nouvelle ligne] Ligne 2
+[Nouvelle ligne] Ligne 3
+[Mot-clé] DEF
+[Identifiant] Inita
+[Symbole] ACCO
+[Symbole] CROO
+[Mot-clé] IN_TOK
+[Identifiant] NR
+[DEBUG] Argument reconnu.
+[Symbole] VIRG
+[Identifiant] NQ
+[DEBUG] Nouvel argument ajouté à la liste.
+[Symbole] VIRG
+[Identifiant] NP
+[DEBUG] Nouvel argument ajouté à la liste.
+[Symbole] PV
+[DEBUG] Arguments 'in:' reconnus.
+[Mot-clé] OUT_TOK
+[Symbole] PARO
+[Identifiant] a
+[Symbole] VIRG
+[Identifiant] NR
+[Symbole] VIRG
+[DEBUG] Identifiant reconnu : 'NR'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Dimension reconnue.
+[Identifiant] NQ
+[Symbole] VIRG
+[DEBUG] Identifiant reconnu : 'NQ'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Dimension ajoutée à la liste.
+[Identifiant] NP
+[Symbole] PARF
+[DEBUG] Identifiant reconnu : 'NP'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Dimension ajoutée à la liste.
+[DEBUG] Tableau 'a' déclaré avec liste de dimensions.
+-----------------------------------------------------------------this is children NR
+-----------------------------------------------------------------this is children NQ
+-----------------------------------------------------------------this is children NP
+       ARRAY_DECL, Val: a
+         VAR, Val: NR
+         VAR, Val: NQ
+         VAR, Val: NP
+[DEBUG] Argument reconnu.
+[Symbole] CROF
+[DEBUG] Arguments 'out:' reconnus.
+[DEBUG] Arguments de fonction reconnus.
+[Nouvelle ligne] Ligne 4
+[Mot-clé] DOM_TOK
+[DEBUG] Section 'Loc:' absente.
+[Identifiant] i
+[Mot-clé] IN
+[Symbole] CROO
+[Nombre entier] 0
+[DEBUG] Constante entière : 0 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] DOTDOT
+[DEBUG] Terme reconnu.
+[Identifiant] NR
+[Opérateur] MOINS
+[DEBUG] Identifiant reconnu : 'NR'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[Nombre entier] 1
+[DEBUG] Constante entière : 1 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] CROF
+[DEBUG] Expression arithmétique : soustraction reconnue.
+[DEBUG] Domaine : i in [..] reconnu.
+[DEBUG] Domaine reconnu.
+[Symbole] VIRG
+[Identifiant] j
+[Mot-clé] IN
+[Symbole] CROO
+[Nombre entier] 0
+[DEBUG] Constante entière : 0 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] DOTDOT
+[DEBUG] Terme reconnu.
+[Identifiant] NQ
+[Opérateur] MOINS
+[DEBUG] Identifiant reconnu : 'NQ'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[Nombre entier] 1
+[DEBUG] Constante entière : 1 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] CROF
+[DEBUG] Expression arithmétique : soustraction reconnue.
+[DEBUG] Domaine : j in [..] reconnu.
+[DEBUG] Nouvel domaine ajouté à la liste.
+[Symbole] VIRG
+[Identifiant] k
+[Mot-clé] IN
+[Symbole] CROO
+[Nombre entier] 0
+[DEBUG] Constante entière : 0 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] DOTDOT
+[DEBUG] Terme reconnu.
+[Identifiant] NP
+[Opérateur] MOINS
+[DEBUG] Identifiant reconnu : 'NP'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[Nombre entier] 1
+[DEBUG] Constante entière : 1 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] CROF
+[DEBUG] Expression arithmétique : soustraction reconnue.
+[DEBUG] Domaine : k in [..] reconnu.
+[DEBUG] Nouvel domaine ajouté à la liste.
+[Nouvelle ligne] Ligne 5
+[Mot-clé] REC_TOK
+[DEBUG] Section 'Dom:' reconnue.
+[Identifiant] a
+[Symbole] CROO
+[Identifiant] i
+[Symbole] VIRG
+[DEBUG] Identifiant reconnu : 'i'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Indice unique reconnu.
+[Identifiant] j
+[Symbole] VIRG
+[DEBUG] Identifiant reconnu : 'j'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Ajout d'un indice à la liste des indices.
+[Identifiant] k
+[Symbole] CROF
+[DEBUG] Identifiant reconnu : 'k'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Ajout d'un indice à la liste des indices.
+[DEBUG] Référence au tableau 'a'.
+[Opérateur] EQ
+[DEBUG] Opérateur d'affectation : '='.
+[Symbole] PARO
+[Symbole] PARO
+[Identifiant] i
+[Opérateur] MUL
+[DEBUG] Identifiant reconnu : 'i'.
+[DEBUG] Facteur reconnu.
+[Identifiant] j
+[Opérateur] PLUS
+[DEBUG] Identifiant reconnu : 'j'.
+[DEBUG] Multiplication reconnue.
+[DEBUG] Terme reconnu.
+[Identifiant] k
+[Symbole] PARF
+[DEBUG] Identifiant reconnu : 'k'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Expression arithmétique : addition reconnue.
+[DEBUG] Expression entre parenthèses reconnue.
+[DEBUG] Facteur reconnu.
+[Opérateur] MOD
+[Identifiant] NP
+[Symbole] PARF
+[DEBUG] Identifiant reconnu : 'NP'.
+[DEBUG] Modulo reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Expression entre parenthèses reconnue.
+[DEBUG] Facteur reconnu.
+[Opérateur] DIV
+[Identifiant] NP
+[Nouvelle ligne] Ligne 6
+[Symbole] ACCF
+[DEBUG] Identifiant reconnu : 'NP'.
+[DEBUG] Division reconnue.
+[DEBUG] Terme reconnu.
+[DEBUG] Affectation à un tableau reconnue.
+[DEBUG] Instruction unique reconnue.
+[DEBUG] Section 'Rec:' reconnue.
+[DEBUG] Fonction 'Inita' reconnue à la ligne 6, scope = 1.
+Variables accessibles dans la fonction 'Inita':
+  [0] (null) ((null))
+
+[DEBUG] Nouvelle fonction ajoutée.
+[Nouvelle ligne] Ligne 7
+[Mot-clé] DEF
+[Identifiant] Initc4
+[Symbole] ACCO
+[Symbole] CROO
+[Mot-clé] IN_TOK
+[Identifiant] NP
+[DEBUG] Argument reconnu.
+[Symbole] PV
+[DEBUG] Arguments 'in:' reconnus.
+[Mot-clé] OUT_TOK
+[Symbole] PARO
+[Identifiant] c4
+[Symbole] VIRG
+[Identifiant] NP
+[Symbole] VIRG
+[DEBUG] Identifiant reconnu : 'NP'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Dimension reconnue.
+[Identifiant] NP
+[Symbole] PARF
+[DEBUG] Identifiant reconnu : 'NP'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Dimension ajoutée à la liste.
+[DEBUG] Tableau 'c4' déclaré avec liste de dimensions.
+-----------------------------------------------------------------this is children NP
+-----------------------------------------------------------------this is children NP
+     ARRAY_DECL, Val: c4
+       VAR, Val: NP
+       VAR, Val: NP
+[DEBUG] Argument reconnu.
+[Symbole] CROF
+[DEBUG] Arguments 'out:' reconnus.
+[DEBUG] Arguments de fonction reconnus.
+[Nouvelle ligne] Ligne 8
+[Mot-clé] DOM_TOK
+[DEBUG] Section 'Loc:' absente.
+[Identifiant] i
+[Mot-clé] IN
+[Symbole] CROO
+[Nombre entier] 0
+[DEBUG] Constante entière : 0 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] DOTDOT
+[DEBUG] Terme reconnu.
+[Identifiant] NP
+[Opérateur] MOINS
+[DEBUG] Identifiant reconnu : 'NP'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[Nombre entier] 1
+[DEBUG] Constante entière : 1 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] CROF
+[DEBUG] Expression arithmétique : soustraction reconnue.
+[DEBUG] Domaine : i in [..] reconnu.
+[DEBUG] Domaine reconnu.
+[Symbole] VIRG
+[Identifiant] j
+[Mot-clé] IN
+[Symbole] CROO
+[Nombre entier] 0
+[DEBUG] Constante entière : 0 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] DOTDOT
+[DEBUG] Terme reconnu.
+[Identifiant] NP
+[Opérateur] MOINS
+[DEBUG] Identifiant reconnu : 'NP'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[Nombre entier] 1
+[DEBUG] Constante entière : 1 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] CROF
+[DEBUG] Expression arithmétique : soustraction reconnue.
+[DEBUG] Domaine : j in [..] reconnu.
+[DEBUG] Nouvel domaine ajouté à la liste.
+[Nouvelle ligne] Ligne 9
+[Mot-clé] REC_TOK
+[DEBUG] Section 'Dom:' reconnue.
+[Identifiant] c4
+[Symbole] CROO
+[Identifiant] i
+[Symbole] VIRG
+[DEBUG] Identifiant reconnu : 'i'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Indice unique reconnu.
+[Identifiant] j
+[Symbole] CROF
+[DEBUG] Identifiant reconnu : 'j'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Ajout d'un indice à la liste des indices.
+[DEBUG] Référence au tableau 'c4'.
+[Opérateur] EQ
+[DEBUG] Opérateur d'affectation : '='.
+[Symbole] PARO
+[Identifiant] i
+[Opérateur] MUL
+[DEBUG] Identifiant reconnu : 'i'.
+[DEBUG] Facteur reconnu.
+[Identifiant] j
+[Opérateur] MOD
+[DEBUG] Identifiant reconnu : 'j'.
+[DEBUG] Multiplication reconnue.
+[Identifiant] NP
+[Symbole] PARF
+[DEBUG] Identifiant reconnu : 'NP'.
+[DEBUG] Modulo reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Expression entre parenthèses reconnue.
+[DEBUG] Facteur reconnu.
+[Opérateur] DIV
+[Identifiant] NP
+[Nouvelle ligne] Ligne 10
+[Symbole] ACCF
+[DEBUG] Identifiant reconnu : 'NP'.
+[DEBUG] Division reconnue.
+[DEBUG] Terme reconnu.
+[DEBUG] Affectation à un tableau reconnue.
+[DEBUG] Instruction unique reconnue.
+[DEBUG] Section 'Rec:' reconnue.
+[DEBUG] Fonction 'Initc4' reconnue à la ligne 10, scope = 2.
+Variables accessibles dans la fonction 'Initc4':
+  [0] (null) ((null))
+  [1] (null) ((null))
+
+[DEBUG] Nouvelle fonction ajoutée.
+[Nouvelle ligne] Ligne 11
+[Mot-clé] DEF
+[Identifiant] Eq1
+[Symbole] ACCO
+[Symbole] CROO
+[Mot-clé] IN_TOK
+[Symbole] PARO
+[Identifiant] sum
+[Symbole] VIRG
+[Identifiant] NP
+[Symbole] PARF
+[DEBUG] Identifiant reconnu : 'NP'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Dimension reconnue.
+[DEBUG] Tableau 'sum' déclaré avec liste de dimensions.
+-----------------------------------------------------------------this is children NP
+   ARRAY_DECL, Val: sum
+     VAR, Val: NP
+[DEBUG] Argument reconnu.
+[Symbole] VIRG
+[Identifiant] r
+[DEBUG] Nouvel argument ajouté à la liste.
+[Symbole] VIRG
+[Identifiant] q
+[DEBUG] Nouvel argument ajouté à la liste.
+[Symbole] VIRG
+[Identifiant] NR
+[DEBUG] Nouvel argument ajouté à la liste.
+[Symbole] VIRG
+[Identifiant] NQ
+[DEBUG] Nouvel argument ajouté à la liste.
+[Symbole] VIRG
+[Identifiant] NP
+[DEBUG] Nouvel argument ajouté à la liste.
+[Symbole] PV
+[DEBUG] Arguments 'in:' reconnus.
+[Mot-clé] INOUT_TOK
+[Symbole] PARO
+[Identifiant] a
+[Symbole] VIRG
+[Identifiant] NR
+[Symbole] VIRG
+[DEBUG] Identifiant reconnu : 'NR'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Dimension reconnue.
+[Identifiant] NQ
+[Symbole] VIRG
+[DEBUG] Identifiant reconnu : 'NQ'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Dimension ajoutée à la liste.
+[Identifiant] NP
+[Symbole] PARF
+[DEBUG] Identifiant reconnu : 'NP'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Dimension ajoutée à la liste.
+[DEBUG] Tableau 'a' déclaré avec liste de dimensions.
+-----------------------------------------------------------------this is children NR
+-----------------------------------------------------------------this is children NQ
+-----------------------------------------------------------------this is children NP
+       ARRAY_DECL, Val: a
+         VAR, Val: NR
+         VAR, Val: NQ
+         VAR, Val: NP
+[DEBUG] Argument reconnu.
+[Symbole] CROF
+[DEBUG] Arguments 'inout:' reconnus.
+[DEBUG] Arguments de fonction reconnus.
+[Nouvelle ligne] Ligne 12
+[Mot-clé] DOM_TOK
+[DEBUG] Section 'Loc:' absente.
+[Identifiant] k
+[Mot-clé] IN
+[Symbole] CROO
+[Nombre entier] 0
+[DEBUG] Constante entière : 0 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] DOTDOT
+[DEBUG] Terme reconnu.
+[Identifiant] NP
+[Opérateur] MOINS
+[DEBUG] Identifiant reconnu : 'NP'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[Nombre entier] 1
+[DEBUG] Constante entière : 1 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] CROF
+[DEBUG] Expression arithmétique : soustraction reconnue.
+[DEBUG] Domaine : k in [..] reconnu.
+[DEBUG] Domaine reconnu.
+[Nouvelle ligne] Ligne 13
+[Mot-clé] REC_TOK
+[DEBUG] Section 'Dom:' reconnue.
+[Identifiant] a
+[Symbole] CROO
+[Identifiant] r
+[Symbole] VIRG
+[DEBUG] Identifiant reconnu : 'r'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Indice unique reconnu.
+[Identifiant] q
+[Symbole] VIRG
+[DEBUG] Identifiant reconnu : 'q'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Ajout d'un indice à la liste des indices.
+[Identifiant] k
+[Symbole] CROF
+[DEBUG] Identifiant reconnu : 'k'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Ajout d'un indice à la liste des indices.
+[DEBUG] Référence au tableau 'a'.
+[Opérateur] EQ
+[DEBUG] Opérateur d'affectation : '='.
+[Identifiant] sum
+[Symbole] CROO
+[Identifiant] k
+[Symbole] CROF
+[DEBUG] Identifiant reconnu : 'k'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Indice unique reconnu.
+[DEBUG] Référence au tableau 'sum'.
+[DEBUG] Référence à un tableau comme facteur.
+[DEBUG] Facteur reconnu.
+[Nouvelle ligne] Ligne 14
+[Symbole] ACCF
+[DEBUG] Terme reconnu.
+[DEBUG] Affectation à un tableau reconnue.
+[DEBUG] Instruction unique reconnue.
+[DEBUG] Section 'Rec:' reconnue.
+[DEBUG] Fonction 'Eq1' reconnue à la ligne 14, scope = 3.
+Variables accessibles dans la fonction 'Eq1':
+  [0] (null) ((null))
+  [1] (null) ((null))
+  [2] (null) ((null))
+
+[DEBUG] Nouvelle fonction ajoutée.
+[Nouvelle ligne] Ligne 15
+[Mot-clé] DEF
+[Identifiant] Eq2
+[Symbole] ACCO
+[Symbole] CROO
+[Mot-clé] IN_TOK
+[Symbole] PARO
+[Identifiant] c4
+[Symbole] VIRG
+[Identifiant] NP
+[Symbole] VIRG
+[DEBUG] Identifiant reconnu : 'NP'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Dimension reconnue.
+[Identifiant] NP
+[Symbole] PARF
+[DEBUG] Identifiant reconnu : 'NP'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Dimension ajoutée à la liste.
+[DEBUG] Tableau 'c4' déclaré avec liste de dimensions.
+-----------------------------------------------------------------this is children NP
+-----------------------------------------------------------------this is children NP
+     ARRAY_DECL, Val: c4
+       VAR, Val: NP
+       VAR, Val: NP
+[DEBUG] Argument reconnu.
+[Symbole] VIRG
+[Identifiant] NR
+[DEBUG] Nouvel argument ajouté à la liste.
+[Symbole] VIRG
+[Identifiant] NQ
+[DEBUG] Nouvel argument ajouté à la liste.
+[Symbole] VIRG
+[Identifiant] NP
+[DEBUG] Nouvel argument ajouté à la liste.
+[Symbole] PV
+[DEBUG] Arguments 'in:' reconnus.
+[Mot-clé] INOUT_TOK
+[Symbole] PARO
+[Identifiant] a
+[Symbole] VIRG
+[Identifiant] NR
+[Symbole] VIRG
+[DEBUG] Identifiant reconnu : 'NR'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Dimension reconnue.
+[Identifiant] NQ
+[Symbole] VIRG
+[DEBUG] Identifiant reconnu : 'NQ'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Dimension ajoutée à la liste.
+[Identifiant] NP
+[Symbole] PARF
+[DEBUG] Identifiant reconnu : 'NP'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Dimension ajoutée à la liste.
+[DEBUG] Tableau 'a' déclaré avec liste de dimensions.
+-----------------------------------------------------------------this is children NR
+-----------------------------------------------------------------this is children NQ
+-----------------------------------------------------------------this is children NP
+       ARRAY_DECL, Val: a
+         VAR, Val: NR
+         VAR, Val: NQ
+         VAR, Val: NP
+[DEBUG] Argument reconnu.
+[Symbole] CROF
+[DEBUG] Arguments 'inout:' reconnus.
+[DEBUG] Arguments de fonction reconnus.
+[Nouvelle ligne] Ligne 16
+[Mot-clé] LOC_TOK
+[Identifiant] r
+[Symbole] VIRG
+[DEBUG] Déclaration de l'identifiant 'r'.
+[DEBUG] Déclaration reconnue.
+[Identifiant] q
+[Symbole] VIRG
+[DEBUG] Déclaration de l'identifiant 'q'.
+[DEBUG] Nouvelle déclaration ajoutée.
+[Commentaire ignoré] Ligne 16
+[Nouvelle ligne] Ligne 17
+[Symbole] PARO
+[Identifiant] sum
+[Symbole] VIRG
+[Identifiant] NP
+[Symbole] PARF
+[DEBUG] Identifiant reconnu : 'NP'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Dimension reconnue.
+[DEBUG] Tableau 'sum' déclaré avec liste de dimensions.
+-----------------------------------------------------------------this is children NP
+   ARRAY_DECL, Val: sum
+     VAR, Val: NP
+[DEBUG] Tableau déclaré.
+[DEBUG] Nouvelle déclaration ajoutée.
+[Commentaire ignoré] Ligne 17
+[Nouvelle ligne] Ligne 18
+[Mot-clé] DOM_TOK
+[DEBUG] Déclarations locales reconnues.
+[Identifiant] i
+[Mot-clé] IN
+[Symbole] CROO
+[Nombre entier] 0
+[DEBUG] Constante entière : 0 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] DOTDOT
+[DEBUG] Terme reconnu.
+[Identifiant] NR
+[Opérateur] MOINS
+[DEBUG] Identifiant reconnu : 'NR'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[Nombre entier] 1
+[DEBUG] Constante entière : 1 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] CROF
+[DEBUG] Expression arithmétique : soustraction reconnue.
+[DEBUG] Domaine : i in [..] reconnu.
+[DEBUG] Domaine reconnu.
+[Symbole] VIRG
+[Identifiant] j
+[Mot-clé] IN
+[Symbole] CROO
+[Nombre entier] 0
+[DEBUG] Constante entière : 0 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] DOTDOT
+[DEBUG] Terme reconnu.
+[Identifiant] NQ
+[Opérateur] MOINS
+[DEBUG] Identifiant reconnu : 'NQ'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[Nombre entier] 1
+[DEBUG] Constante entière : 1 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] CROF
+[DEBUG] Expression arithmétique : soustraction reconnue.
+[DEBUG] Domaine : j in [..] reconnu.
+[DEBUG] Nouvel domaine ajouté à la liste.
+[Symbole] VIRG
+[Identifiant] k
+[Mot-clé] IN
+[Symbole] CROO
+[Nombre entier] 0
+[DEBUG] Constante entière : 0 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] DOTDOT
+[DEBUG] Terme reconnu.
+[Identifiant] NP
+[Opérateur] MOINS
+[DEBUG] Identifiant reconnu : 'NP'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[Nombre entier] 1
+[DEBUG] Constante entière : 1 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] CROF
+[DEBUG] Expression arithmétique : soustraction reconnue.
+[DEBUG] Domaine : k in [..] reconnu.
+[DEBUG] Nouvel domaine ajouté à la liste.
+[Symbole] VIRG
+[Identifiant] l
+[Mot-clé] IN
+[Symbole] CROO
+[Nombre entier] 0
+[DEBUG] Constante entière : 0 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] DOTDOT
+[DEBUG] Terme reconnu.
+[Identifiant] NP
+[Opérateur] MOINS
+[DEBUG] Identifiant reconnu : 'NP'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[Nombre entier] 1
+[DEBUG] Constante entière : 1 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] CROF
+[DEBUG] Expression arithmétique : soustraction reconnue.
+[DEBUG] Domaine : l in [..] reconnu.
+[DEBUG] Nouvel domaine ajouté à la liste.
+[Nouvelle ligne] Ligne 19
+[Mot-clé] REC_TOK
+[DEBUG] Section 'Dom:' reconnue.
+[Symbole] ACCO
+[Nouvelle ligne] Ligne 20
+[Identifiant] l
+[Opérateur] DBL_EQ
+[DEBUG] Identifiant reconnu : 'l'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Opérateur relationnel : '=='.
+[Nombre entier] 0
+[DEBUG] Constante entière : 0 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] QMARK
+[DEBUG] Terme reconnu.
+[Identifiant] sum
+[Symbole] CROO
+[Identifiant] k
+[Symbole] CROF
+[DEBUG] Identifiant reconnu : 'k'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Indice unique reconnu.
+[DEBUG] Référence au tableau 'sum'.
+[Opérateur] EQ
+[DEBUG] Opérateur d'affectation : '='.
+[Nombre entier] 0
+[DEBUG] Constante entière : 0 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] COLON
+[DEBUG] Terme reconnu.
+[DEBUG] Affectation à un tableau reconnue.
+[DEBUG] Instruction unique reconnue.
+[DEBUG] Bloc d'instructions reconnu comme partie de la condition.
+[Symbole] PV
+[DEBUG] Partie optionnelle d'une condition (vide) reconnue.
+[DEBUG] Condition reconnue avec opérateur relationnel.
+[DEBUG] Condition reconnue.
+[DEBUG] Instruction reconnue.
+[Nouvelle ligne] Ligne 21
+[Identifiant] sum
+[Symbole] CROO
+[Identifiant] k
+[Symbole] CROF
+[DEBUG] Identifiant reconnu : 'k'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Indice unique reconnu.
+[DEBUG] Référence au tableau 'sum'.
+[Opérateur] PLUSEQ
+[DEBUG] Opérateur d'affectation : '+='.
+[Identifiant] a
+[Symbole] CROO
+[Identifiant] i
+[Symbole] VIRG
+[DEBUG] Identifiant reconnu : 'i'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Indice unique reconnu.
+[Identifiant] j
+[Symbole] VIRG
+[DEBUG] Identifiant reconnu : 'j'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Ajout d'un indice à la liste des indices.
+[Identifiant] l
+[Symbole] CROF
+[DEBUG] Identifiant reconnu : 'l'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Ajout d'un indice à la liste des indices.
+[DEBUG] Référence au tableau 'a'.
+[DEBUG] Référence à un tableau comme facteur.
+[DEBUG] Facteur reconnu.
+[Opérateur] MUL
+[Identifiant] c4
+[Symbole] CROO
+[Identifiant] l
+[Symbole] VIRG
+[DEBUG] Identifiant reconnu : 'l'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Indice unique reconnu.
+[Identifiant] k
+[Symbole] CROF
+[DEBUG] Identifiant reconnu : 'k'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Ajout d'un indice à la liste des indices.
+[DEBUG] Référence au tableau 'c4'.
+[DEBUG] Référence à un tableau comme facteur.
+[DEBUG] Multiplication reconnue.
+[Symbole] PV
+[DEBUG] Terme reconnu.
+[DEBUG] Affectation à un tableau reconnue.
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[Nouvelle ligne] Ligne 22
+[Identifiant] k
+[Opérateur] DBL_EQ
+[DEBUG] Identifiant reconnu : 'k'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Opérateur relationnel : '=='.
+[Identifiant] NP
+[Opérateur] MOINS
+[DEBUG] Identifiant reconnu : 'NP'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[Nombre entier] 1
+[DEBUG] Constante entière : 1 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] QMARK
+[DEBUG] Expression arithmétique : soustraction reconnue.
+[Identifiant] l
+[Opérateur] DBL_EQ
+[DEBUG] Identifiant reconnu : 'l'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Opérateur relationnel : '=='.
+[Identifiant] NP
+[Opérateur] MOINS
+[DEBUG] Identifiant reconnu : 'NP'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[Nombre entier] 1
+[DEBUG] Constante entière : 1 reconnue.
+[DEBUG] Facteur reconnu.
+[Symbole] QMARK
+[DEBUG] Expression arithmétique : soustraction reconnue.
+[Nouvelle ligne] Ligne 23
+[Symbole] ACCO
+[Nouvelle ligne] Ligne 24
+[Identifiant] r
+[Opérateur] EQ
+[DEBUG] Opérateur d'affectation : '='.
+[Identifiant] i
+[Symbole] PV
+[DEBUG] Identifiant reconnu : 'i'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Affectation reconnue : r (opération).
+[DEBUG] Instruction reconnue.
+[Nouvelle ligne] Ligne 25
+[Identifiant] q
+[Opérateur] EQ
+[DEBUG] Opérateur d'affectation : '='.
+[Identifiant] j
+[Symbole] PV
+[DEBUG] Identifiant reconnu : 'j'.
+[DEBUG] Facteur reconnu.
+[DEBUG] Terme reconnu.
+[DEBUG] Affectation reconnue : q (opération).
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[Nouvelle ligne] Ligne 26
+[Identifiant] Eq1
+[Symbole] PARO
+[Symbole] PARF
+[DEBUG] Appel de fonction 'Eq1' sans arguments.
+[Commentaire ignoré] Ligne 26
+[Nouvelle ligne] Ligne 27
+[Symbole] ACCF
+[DEBUG] Appel de fonction reconnu.
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[DEBUG] Bloc d'instructions reconnu.
+[DEBUG] Bloc d'instructions reconnu comme partie de la condition.
+[Symbole] COLON
+[Symbole] COLON
+[DEBUG] Partie optionnelle d'une condition (vide) reconnue.
+[DEBUG] Condition reconnue avec opérateur relationnel.
+[DEBUG] Condition reconnue.
+[DEBUG] Instruction unique reconnue.
+[DEBUG] Bloc d'instructions reconnu comme partie de la condition.
+[Nouvelle ligne] Ligne 28
+[Symbole] ACCF
+[DEBUG] Partie optionnelle d'une condition (vide) reconnue.
+[DEBUG] Condition reconnue avec opérateur relationnel.
+[DEBUG] Condition reconnue.
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[DEBUG] Bloc d'instructions reconnu.
+[DEBUG] Section 'Rec:' reconnue.
+[Nouvelle ligne] Ligne 29
+[Symbole] ACCF
+[DEBUG] Fonction 'Eq2' reconnue à la ligne 29, scope = 4.
+Variables accessibles dans la fonction 'Eq2':
+  [0] (null) ((null))
+  [1] (null) ((null))
+  [2] (null) ((null))
+  [3] (null) ((null))
+
+[DEBUG] Nouvelle fonction ajoutée.
+[Nouvelle ligne] Ligne 30
+[Mot-clé] DEF
+[Mot-clé] MAIN
+[Symbole] ACCO
+[Nouvelle ligne] Ligne 31
+[Mot-clé] LOC_TOK
+[Identifiant] NR
+[Symbole] VIRG
+[DEBUG] Déclaration de l'identifiant 'NR'.
+[DEBUG] Déclaration reconnue.
+[Identifiant] NQ
+[Symbole] VIRG
+[DEBUG] Déclaration de l'identifiant 'NQ'.
+[DEBUG] Nouvelle déclaration ajoutée.
+[Identifiant] NP
+[Nouvelle ligne] Ligne 32
+[Mot-clé] DOM_TOK
+[DEBUG] Déclaration de l'identifiant 'NP'.
+[DEBUG] Nouvelle déclaration ajoutée.
+[DEBUG] Déclarations locales reconnues.
+[Nouvelle ligne] Ligne 33
+[Mot-clé] REC_TOK
+[DEBUG] Section 'Dom:' vide reconnue.
+[Symbole] ACCO
+[Nouvelle ligne] Ligne 34
+[Mot-clé] PRINTSTR
+[Symbole] PARO
+[Chaîne] "Entrez une valeur entière NR : "
+[Symbole] PARF
+[DEBUG] Impression de la chaîne de caractères : "Entrez une valeur entière NR : ".
+[DEBUG] Instruction reconnue.
+[Symbole] PV
+[Nouvelle ligne] Ligne 35
+[Mot-clé] READ
+[Symbole] PARO
+[Identifiant] NR
+[Symbole] PARF
+[DEBUG] Lecture avec 'read' de la variable 'NR'.
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[Symbole] PV
+[Nouvelle ligne] Ligne 36
+[Mot-clé] PRINTSTR
+[Symbole] PARO
+[Chaîne] "Entrez une valeur entière NQ : "
+[Symbole] PARF
+[DEBUG] Impression de la chaîne de caractères : "Entrez une valeur entière NQ : ".
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[Symbole] PV
+[Nouvelle ligne] Ligne 37
+[Mot-clé] READ
+[Symbole] PARO
+[Identifiant] NQ
+[Symbole] PARF
+[DEBUG] Lecture avec 'read' de la variable 'NQ'.
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[Symbole] PV
+[Nouvelle ligne] Ligne 38
+[Mot-clé] PRINTSTR
+[Symbole] PARO
+[Chaîne] "Entrez une valeur entière NP : "
+[Symbole] PARF
+[DEBUG] Impression de la chaîne de caractères : "Entrez une valeur entière NP : ".
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[Symbole] PV
+[Nouvelle ligne] Ligne 39
+[Mot-clé] READ
+[Symbole] PARO
+[Identifiant] NP
+[Symbole] PARF
+[DEBUG] Lecture avec 'read' de la variable 'NP'.
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[Symbole] PV
+[Nouvelle ligne] Ligne 40
+[Mot-clé] PRINTSTR
+[Symbole] PARO
+[Chaîne] "Le résultat est : "
+[Symbole] PARF
+[DEBUG] Impression de la chaîne de caractères : "Le résultat est : ".
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[Symbole] PV
+[Nouvelle ligne] Ligne 41
+[Mot-clé] PRINT
+[Symbole] PARO
+[Identifiant] Eq2
+[Symbole] PARO
+[Identifiant] Initc4
+[Symbole] PARO
+[Symbole] PARF
+[DEBUG] Appel de fonction 'Initc4' sans arguments.
+[DEBUG] Appel de fonction comme premier argument.
+[Symbole] VIRG
+[Identifiant] Inita
+[Symbole] PARO
+[Symbole] PARF
+[DEBUG] Appel de fonction 'Inita' sans arguments.
+[DEBUG] Ajout d'un appel de fonction dans la liste des arguments.
+[Symbole] PARF
+[DEBUG] Appel de fonction 'Eq2' avec arguments.
+[Symbole] PARF
+[DEBUG] Impression du résultat d'un appel de fonction.
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[Nouvelle ligne] Ligne 42
+[Symbole] ACCF
+[DEBUG] Bloc d'instructions reconnu.
+[DEBUG] Section 'Rec:' reconnue.
+[Nouvelle ligne] Ligne 43
+[Symbole] ACCF
+[Nouvelle ligne] Ligne 44
+[Symbole] ACCF
+Programme 'doitgen' reconnu.
+[Nouvelle ligne] Ligne 45
+
+=== Vérification des dépendances fonctionnelles ===
+Graphe des dépendances :
+
+=== Vérification des références aux indices de tableaux ===
+
+=== Vérification d'accessibilité des variables dans les sections 'Rec:' ===
+
+=== Arbre Syntaxique Abstrait ===
+ PROGRAM, Val: doitgen
+   FUNCTIONS
+     FUNCTION, Val: Inita
+       ARGS
+         SECTIONARGS, Val: in
+           ARGLIST
+             ID_ARG, Val: NR
+             ID_ARG, Val: NQ
+             ID_ARG, Val: NP
+         LARGS
+           SECTIONARGS, Val: out
+             ARGLIST
+               ARRAY_DECL, Val: a
+                 VAR, Val: NR
+                 VAR, Val: NQ
+                 VAR, Val: NP
+       LOC
+       DOM
+         DOMLIST
+           DOMAIN, Val: i
+             CONST, Val: 0
+             SUB
+               VAR, Val: NR
+               CONST, Val: 1
+           DOMAIN, Val: j
+             CONST, Val: 0
+             SUB
+               VAR, Val: NQ
+               CONST, Val: 1
+           DOMAIN, Val: k
+             CONST, Val: 0
+             SUB
+               VAR, Val: NP
+               CONST, Val: 1
+       REC
+         BLOCKINST
+           ARRAY_ASSIGN
+             ARRAYREF, Val: a
+               ELIST
+                 VAR, Val: i
+                 VAR, Val: j
+                 VAR, Val: k
+             DIV
+               MOD
+                 ADD
+                   MUL
+                     VAR, Val: i
+                     VAR, Val: j
+                   VAR, Val: k
+                 VAR, Val: NP
+               VAR, Val: NP
+     FUNCTION, Val: Initc4
+       ARGS
+         SECTIONARGS, Val: in
+           ARGLIST
+             ID_ARG, Val: NP
+         LARGS
+           SECTIONARGS, Val: out
+             ARGLIST
+               ARRAY_DECL, Val: c4
+                 VAR, Val: NP
+                 VAR, Val: NP
+       LOC
+       DOM
+         DOMLIST
+           DOMAIN, Val: i
+             CONST, Val: 0
+             SUB
+               VAR, Val: NP
+               CONST, Val: 1
+           DOMAIN, Val: j
+             CONST, Val: 0
+             SUB
+               VAR, Val: NP
+               CONST, Val: 1
+       REC
+         BLOCKINST
+           ARRAY_ASSIGN
+             ARRAYREF, Val: c4
+               ELIST
+                 VAR, Val: i
+                 VAR, Val: j
+             DIV
+               MOD
+                 MUL
+                   VAR, Val: i
+                   VAR, Val: j
+                 VAR, Val: NP
+               VAR, Val: NP
+     FUNCTION, Val: Eq1
+       ARGS
+         SECTIONARGS, Val: in
+           ARGLIST
+             ARRAY_DECL, Val: sum
+               VAR, Val: NP
+             ID_ARG, Val: r
+             ID_ARG, Val: q
+             ID_ARG, Val: NR
+             ID_ARG, Val: NQ
+             ID_ARG, Val: NP
+         LARGS
+           SECTIONARGS, Val: inout
+             ARGLIST
+               ARRAY_DECL, Val: a
+                 VAR, Val: NR
+                 VAR, Val: NQ
+                 VAR, Val: NP
+       LOC
+       DOM
+         DOMLIST
+           DOMAIN, Val: k
+             CONST, Val: 0
+             SUB
+               VAR, Val: NP
+               CONST, Val: 1
+       REC
+         BLOCKINST
+           ARRAY_ASSIGN
+             ARRAYREF, Val: a
+               ELIST
+                 VAR, Val: r
+                 VAR, Val: q
+                 VAR, Val: k
+             ARRAYREF, Val: sum
+               ELIST
+                 VAR, Val: k
+     FUNCTION, Val: Eq2
+       ARGS
+         SECTIONARGS, Val: in
+           ARGLIST
+             ARRAY_DECL, Val: c4
+               VAR, Val: NP
+               VAR, Val: NP
+             ID_ARG, Val: NR
+             ID_ARG, Val: NQ
+             ID_ARG, Val: NP
+         LARGS
+           SECTIONARGS, Val: inout
+             ARGLIST
+               ARRAY_DECL, Val: a
+                 VAR, Val: NR
+                 VAR, Val: NQ
+                 VAR, Val: NP
+       LOC
+         DECL_LIST
+           VAR_DECL, Val: r
+           VAR_DECL, Val: q
+           ARRAY_DECL, Val: sum
+             VAR, Val: NP
+       DOM
+         DOMLIST
+           DOMAIN, Val: i
+             CONST, Val: 0
+             SUB
+               VAR, Val: NR
+               CONST, Val: 1
+           DOMAIN, Val: j
+             CONST, Val: 0
+             SUB
+               VAR, Val: NQ
+               CONST, Val: 1
+           DOMAIN, Val: k
+             CONST, Val: 0
+             SUB
+               VAR, Val: NP
+               CONST, Val: 1
+           DOMAIN, Val: l
+             CONST, Val: 0
+             SUB
+               VAR, Val: NP
+               CONST, Val: 1
+       REC
+         BLOCKINST
+           LISTEI
+             COND
+               VAR, Val: l
+               CONST, Val: 0
+               BLOCKINST
+                 ARRAY_ASSIGN
+                   ARRAYREF, Val: sum
+                     ELIST
+                       VAR, Val: k
+                   CONST, Val: 0
+               B
+             ARRAY_ASSIGN
+               ARRAYREF, Val: sum
+                 ELIST
+                   VAR, Val: k
+               MUL
+                 ARRAYREF, Val: a
+                   ELIST
+                     VAR, Val: i
+                     VAR, Val: j
+                     VAR, Val: l
+                 ARRAYREF, Val: c4
+                   ELIST
+                     VAR, Val: l
+                     VAR, Val: k
+             COND
+               VAR, Val: k
+               SUB
+                 VAR, Val: NP
+                 CONST, Val: 1
+               BLOCKINST
+                 COND
+                   VAR, Val: l
+                   SUB
+                     VAR, Val: NP
+                     CONST, Val: 1
+                   BLOCKINST
+                     LISTEI
+                       ASSIGN, Val: r
+                         OP_EQ, Val: =
+                           VAR, Val: i
+                       ASSIGN, Val: q
+                         OP_EQ, Val: =
+                           VAR, Val: j
+                       CALL, Val: Eq1
+                   B
+               B
+   MAIN, Val: Main
+     LOC
+       DECL_LIST
+         VAR_DECL, Val: NR
+         VAR_DECL, Val: NQ
+         VAR_DECL, Val: NP
+     DOM
+     REC
+       BLOCKINST
+         LISTEI
+           PRINTSTR, Val: "Entrez une valeur entière NR : "
+           READ, Val: NR
+           PRINTSTR, Val: "Entrez une valeur entière NQ : "
+           READ, Val: NQ
+           PRINTSTR, Val: "Entrez une valeur entière NP : "
+           READ, Val: NP
+           PRINTSTR, Val: "Le résultat est : "
+           PRINT
+             CALL, Val: Eq2
+               LCALL
+                 CALL, Val: Initc4
+                 CALL, Val: Inita
+Table des symboles:
+Name	Type	DataType	Scope
+NR	Variable	int	0
+NQ	Variable	int	0
+NP	Variable	int	0
+a	Variable	array	0
+Inita	Function	void	1
+NP	Variable	int	1
+c4	Variable	array	1
+Initc4	Function	void	2
+sum	Variable	array	2
+r	Variable	int	2
+q	Variable	int	2
+NR	Variable	int	2
+NQ	Variable	int	2
+NP	Variable	int	2
+a	Variable	array	2
+Eq1	Function	void	3
+c4	Variable	array	3
+NR	Variable	int	3
+NQ	Variable	int	3
+NP	Variable	int	3
+a	Variable	array	3
+r	Variable	int	3
+q	Variable	int	3
+Eq2	Function	void	4
+NR	Variable	int	4
+NQ	Variable	int	4
+NP	Variable	int	4
+Main	Function	void	0

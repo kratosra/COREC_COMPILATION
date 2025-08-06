@@ -1,0 +1,12 @@
+prog doitgen {
+
+def Main {
+Loc: NR
+Dom:
+Rec: {
+printstr("Entrez une valeur entière NR : ");
+read(NR);
+print(NR)
+}
+}
+     }

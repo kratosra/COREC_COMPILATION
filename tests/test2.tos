@@ -1,0 +1,143 @@
+[Commentaire ignoré] Ligne 1
+[Nouvelle ligne] Ligne 2
+[Nouvelle ligne] Ligne 3
+[Mot-clé] PROG
+[Identifiant] Calculatrice
+[Symbole] ACCO
+[DEBUG] Fin de la liste de fonctions.
+[Nouvelle ligne] Ligne 4
+[Nouvelle ligne] Ligne 5
+[Mot-clé] DEF
+[Mot-clé] MAIN
+[Symbole] ACCO
+[Nouvelle ligne] Ligne 6
+[Mot-clé] LOC_TOK
+[Identifiant] NR
+[Symbole] VIRG
+[DEBUG] Déclaration de l'identifiant 'NR'.
+[DEBUG] Déclaration reconnue.
+[Identifiant] NQ
+[Symbole] VIRG
+[DEBUG] Déclaration de l'identifiant 'NQ'.
+[DEBUG] Nouvelle déclaration ajoutée.
+[Identifiant] NP
+[Nouvelle ligne] Ligne 7
+[Mot-clé] DOM_TOK
+[DEBUG] Déclaration de l'identifiant 'NP'.
+[DEBUG] Nouvelle déclaration ajoutée.
+[DEBUG] Déclarations locales reconnues.
+[Nouvelle ligne] Ligne 8
+[Mot-clé] REC_TOK
+[DEBUG] Section 'Dom:' vide reconnue.
+[Symbole] ACCO
+[Nouvelle ligne] Ligne 9
+[Mot-clé] PRINTSTR
+[Symbole] PARO
+[Chaîne] "Entrez une valeur entière NR : "
+[Symbole] PARF
+[DEBUG] Impression de la chaîne de caractères : "Entrez une valeur entière NR : ".
+[DEBUG] Instruction reconnue.
+[Symbole] PV
+[Nouvelle ligne] Ligne 10
+[Mot-clé] READ
+[Symbole] PARO
+[Identifiant] NR
+[Symbole] PARF
+[DEBUG] Lecture avec 'read' de la variable 'NR'.
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[Symbole] PV
+[Nouvelle ligne] Ligne 11
+[Mot-clé] PRINTSTR
+[Symbole] PARO
+[Chaîne] "Entrez une valeur entière NQ : "
+[Symbole] PARF
+[DEBUG] Impression de la chaîne de caractères : "Entrez une valeur entière NQ : ".
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[Symbole] PV
+[Nouvelle ligne] Ligne 12
+[Mot-clé] READ
+[Symbole] PARO
+[Identifiant] NQ
+[Symbole] PARF
+[DEBUG] Lecture avec 'read' de la variable 'NQ'.
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[Symbole] PV
+[Nouvelle ligne] Ligne 13
+[Mot-clé] PRINTSTR
+[Symbole] PARO
+[Chaîne] "Entrez une valeur entière NP : "
+[Symbole] PARF
+[DEBUG] Impression de la chaîne de caractères : "Entrez une valeur entière NP : ".
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[Symbole] PV
+[Nouvelle ligne] Ligne 14
+[Mot-clé] READ
+[Symbole] PARO
+[Identifiant] NP
+[Symbole] PARF
+[DEBUG] Lecture avec 'read' de la variable 'NP'.
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[Symbole] PV
+[Nouvelle ligne] Ligne 15
+[Mot-clé] PRINTSTR
+[Symbole] PARO
+[Chaîne] "Le résultat est : "
+[Symbole] PARF
+[DEBUG] Impression de la chaîne de caractères : "Le résultat est : ".
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[Symbole] PV
+[Nouvelle ligne] Ligne 16
+[Mot-clé] PRINT
+[Symbole] PARO
+[Identifiant] NR
+[Symbole] PARF
+[DEBUG] Impression de la variable 'NR'.
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[Nouvelle ligne] Ligne 17
+[Symbole] ACCF
+[DEBUG] Bloc d'instructions reconnu.
+[DEBUG] Section 'Rec:' reconnue.
+[Nouvelle ligne] Ligne 18
+[Symbole] ACCF
+[Nouvelle ligne] Ligne 19
+[Symbole] ACCF
+Programme 'Calculatrice' reconnu.
+[Nouvelle ligne] Ligne 20
+[Nouvelle ligne] Ligne 21
+[Nouvelle ligne] Ligne 22
+[Nouvelle ligne] Ligne 23
+
+=== Vérification des dépendances fonctionnelles ===
+Graphe des dépendances :
+
+=== Vérification des références aux indices de tableaux ===
+
+=== Vérification d'accessibilité des variables dans les sections 'Rec:' ===
+
+=== Arbre Syntaxique Abstrait ===
+ PROGRAM, Val: Calculatrice
+   FUNCTIONS
+   MAIN, Val: Main
+     LOC
+       DECL_LIST
+         VAR_DECL, Val: NR
+         VAR_DECL, Val: NQ
+         VAR_DECL, Val: NP
+     DOM
+     REC
+       BLOCKINST
+         LISTEI
+           PRINTSTR, Val: "Entrez une valeur entière NR : "
+           READ, Val: NR
+           PRINTSTR, Val: "Entrez une valeur entière NQ : "
+           READ, Val: NQ
+           PRINTSTR, Val: "Entrez une valeur entière NP : "
+           READ, Val: NP
+           PRINTSTR, Val: "Le résultat est : "
+           PRINT, Val: NR
+Table des symboles:
+Name	Type	DataType	Scope
+NR	Variable	int	0
+NQ	Variable	int	0
+NP	Variable	int	0
+Main	Function	void	0

@@ -1,0 +1,21 @@
+prog doitgen {
+
+def Inita { [in: NR,NQ,NP; out: (a,NR,NQ,NP)]
+Dom: i in [0..NR-1], j in [0..NQ-1], k in [0..NP-1]
+Rec: a[i,j,k]=((i*j + k) % NP) / NP
+}
+
+def Main { 
+Loc: NR,NQ,NP /* déclaration de variables locales entières */
+Dom:
+Rec:{
+  NR=4;
+  NP=NR;
+  NQ=NR;
+  print(NP);
+  print(NQ);
+  print(NR)
+  }
+
+
+}}

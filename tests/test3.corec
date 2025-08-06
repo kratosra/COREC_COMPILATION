@@ -1,0 +1,24 @@
+
+prog Calculatrice {
+    
+   def Main {
+Loc: NR,NQ,NP
+Dom: k in [1..NP-1]
+Rec: {
+    NP+=7;
+    NR-=8;
+    NQ*=9;
+    NP/=2;
+    NP=3;
+    NP+=NP+4*(4-NQ);
+    print(NP);
+    print(NQ);
+    print(NR)
+    
+
+}
+}
+     }
+
+
+

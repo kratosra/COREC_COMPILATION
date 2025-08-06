@@ -1,0 +1,26 @@
+/* 
+ * Programme COREC : Calculatrice Simple
+ * Description : Ce programme lit deux entiers de l'utilisateur, calcule leur somme,
+ *               leur différence, leur produit et leur quotient, puis affiche les résultats.
+ */
+
+prog Calculatrice {
+    
+   def Main {
+Loc: NR,NQ,NP
+Dom:
+Rec: {
+printstr("Entrez une valeur entière NR : ");
+read(NR);
+printstr("Entrez une valeur entière NQ : ");
+read(NQ);
+printstr("Entrez une valeur entière NP : ");
+read(NP);
+printstr("Le résultat est : ");
+print(NR)
+}
+}
+     }
+
+
+

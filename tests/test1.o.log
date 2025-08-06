@@ -1,0 +1,77 @@
+DEBUG : Variable 'NR' trouvée avec le label 'var_0'.
+[Mot-clé] PROG
+[Identifiant] doitgen
+[Symbole] ACCO
+[DEBUG] Fin de la liste de fonctions.
+[Nouvelle ligne] Ligne 2
+[Nouvelle ligne] Ligne 3
+[Mot-clé] DEF
+[Mot-clé] MAIN
+[Symbole] ACCO
+[Nouvelle ligne] Ligne 4
+[Mot-clé] LOC_TOK
+[Identifiant] NR
+[Nouvelle ligne] Ligne 5
+[Mot-clé] DOM_TOK
+[DEBUG] Déclaration de l'identifiant 'NR'.
+[DEBUG] Déclaration reconnue.
+[DEBUG] Déclarations locales reconnues.
+[Nouvelle ligne] Ligne 6
+[Mot-clé] REC_TOK
+[DEBUG] Section 'Dom:' vide reconnue.
+[Symbole] ACCO
+[Nouvelle ligne] Ligne 7
+[Mot-clé] PRINTSTR
+[Symbole] PARO
+[Chaîne] "Entrez une valeur entière NR : "
+[Symbole] PARF
+[DEBUG] Impression de la chaîne de caractères : "Entrez une valeur entière NR : ".
+[DEBUG] Instruction reconnue.
+[Symbole] PV
+[Nouvelle ligne] Ligne 8
+[Mot-clé] READ
+[Symbole] PARO
+[Identifiant] NR
+[Symbole] PARF
+[DEBUG] Lecture avec 'read' de la variable 'NR'.
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[Symbole] PV
+[Nouvelle ligne] Ligne 9
+[Mot-clé] PRINT
+[Symbole] PARO
+[Identifiant] NR
+[Symbole] PARF
+[DEBUG] Impression de la variable 'NR'.
+[DEBUG] Nouvelle instruction ajoutée dans la liste d'instructions.
+[Nouvelle ligne] Ligne 10
+[Symbole] ACCF
+[DEBUG] Bloc d'instructions reconnu.
+[DEBUG] Section 'Rec:' reconnue.
+[Nouvelle ligne] Ligne 11
+[Symbole] ACCF
+[Nouvelle ligne] Ligne 12
+[Symbole] ACCF
+Programme 'doitgen' reconnu.
+[Nouvelle ligne] Ligne 13
+
+=== Vérification des dépendances fonctionnelles ===
+Graphe des dépendances :
+
+=== Vérification des références aux indices de tableaux ===
+
+=== Vérification d'accessibilité des variables dans les sections 'Rec:' ===
+
+=== Arbre Syntaxique Abstrait ===
+ PROGRAM, Val: doitgen
+   FUNCTIONS
+   MAIN, Val: Main
+     LOC
+       DECL_LIST
+         VAR_DECL, Val: NR
+     DOM
+     REC
+       BLOCKINST
+         LISTEI
+           PRINTSTR, Val: "Entrez une valeur entière NR : "
+           READ, Val: NR
+           PRINT, Val: NR
